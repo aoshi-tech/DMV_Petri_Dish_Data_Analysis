@@ -1,0 +1,31 @@
+name of compound,target,delta S mean,delta S variance
+GSK-2636771,PIK3CB,-1.99,0.70
+Triciribine phosphate,AKT1,-1.51,0.81
+Clomipramine HCl,SLC6A4,-1.35,0.50
+Ketorolac,COX1/2,-1.31,0.75
+Sibutramine HCl,HTR1A,-1.21,0.27
+Geldanamycin,HSP90AB1,-1.20,0.79
+Alvespimycin HCl,HSP90AB1,-1.17,0.65
+TAK-285,EGFR,-1.12,0.18
+Duloxetine HCl,SLC6A4,-1.12,0.15
+SCH-900776,CHEK1,-1.01,0.16
+Tivozanib,FLT1,-0.95,0.53
+Varlitinib tosylate,EGFR,-0.92,0.35
+Piboserod HCl,HTR4,-0.87,0.51
+Trametinib,MAP2K1,-0.83,0.14
+A-443654,AKT1,-0.82,0.04
+Fluvastatin,HMGCR,-0.80,0.04
+Mycophenolic acid,IMPDH1,-0.77,0.04
+R-1487,MAPK14,-0.71,0.33
+Isradipine,CACNA1D,-0.71,0.17
+IKK-2 Inhibitor VIII,IKBKB,-0.71,0.12
+BMS-345541,IKBKB,-0.71,0.38
+GNE-490,PIK3CA,-0.66,0.25
+DCC-2036,ABL1,-0.64,0.12
+AT-7867,AKT1,-0.62,0.16
+Zosuquidar tri-HCl,ABCBA,-0.60,0.09
+Retaspimycin,HSP90AB1,-0.57,0.18
+Mycophenolate mofetil,IMPDH1,-0.55,0.06
+AIM-100,TNK2,-0.54,0.16
+Temocapril HCl,ACE,-0.53,0.11
+Erlotinib HCl,EGFR,-0.52,0.21
